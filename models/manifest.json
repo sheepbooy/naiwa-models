@@ -1,0 +1,1029 @@
+{
+  "repository": "https://github.com/sheepbooy/naiwa-models",
+  "releaseTag": "v1.0.0",
+  "license": "CC-BY-NC-4.0",
+  "totalHighPolyBytes": 1147324212,
+  "totalPreviewBytes": 19574340,
+  "models": [
+    {
+      "id": "01",
+      "key": "heart",
+      "name": "奶蛙（比心）",
+      "label": "心蛙",
+      "bio": "双手捧出一颗暖橘色小爱心，锅里最会营业的甜心招牌蛙。",
+      "highPoly": {
+        "filename": "01-heart-highpoly.glb",
+        "bytes": 23516200,
+        "sizeMB": 22.43,
+        "vertices": 388940,
+        "triangles": 700728,
+        "textures": [
+          "BaseColor 4096x4096",
+          "MetallicRoughness 4096x4096",
+          "Normal 4096x4096"
+        ],
+        "textureResolutions": [
+          "4096x4096",
+          "4096x4096",
+          "4096x4096"
+        ],
+        "dimensions": [
+          0.7612,
+          1.12,
+          0.6899
+        ],
+        "downloadUrl": "https://github.com/sheepbooy/naiwa-models/releases/download/v1.0.0/01-heart-highpoly.glb"
+      },
+      "preview": {
+        "filename": "01-奶蛙-比心.glb",
+        "path": "models/preview/01-奶蛙-比心.glb",
+        "bytes": 968448,
+        "sizeKB": 945.8,
+        "vertices": 20980,
+        "triangles": 32000,
+        "textures": [
+          "BaseColor 1024x1024",
+          "MetallicRoughness 512x512"
+        ],
+        "textureResolutions": [
+          "1024x1024",
+          "512x512"
+        ],
+        "dimensions": [
+          1.4611,
+          2.15,
+          1.3242
+        ]
+      }
+    },
+    {
+      "id": "02",
+      "key": "side",
+      "name": "奶蛙（侧身）",
+      "label": "侧蛙",
+      "bio": "挺着圆滚滚的小肚腩双手揣腹，淡定侧站的灵魂表情包本尊。",
+      "highPoly": {
+        "filename": "02-side-highpoly.glb",
+        "bytes": 61437644,
+        "sizeMB": 58.59,
+        "vertices": 1071884,
+        "triangles": 1999590,
+        "textures": [
+          "BaseColor 4096x4096",
+          "MetallicRoughness 4096x4096",
+          "Normal 4096x4096"
+        ],
+        "textureResolutions": [
+          "4096x4096",
+          "4096x4096",
+          "4096x4096"
+        ],
+        "dimensions": [
+          0.5741,
+          1.1154,
+          0.5886
+        ],
+        "downloadUrl": "https://github.com/sheepbooy/naiwa-models/releases/download/v1.0.0/02-side-highpoly.glb"
+      },
+      "preview": {
+        "filename": "02-奶蛙-侧身.glb",
+        "path": "models/preview/02-奶蛙-侧身.glb",
+        "bytes": 1002852,
+        "sizeKB": 979.3,
+        "vertices": 20283,
+        "triangles": 32000,
+        "textures": [
+          "BaseColor 1024x1024",
+          "MetallicRoughness 512x512"
+        ],
+        "textureResolutions": [
+          "1024x1024",
+          "512x512"
+        ],
+        "dimensions": [
+          1.1063,
+          2.15,
+          1.1345
+        ]
+      }
+    },
+    {
+      "id": "03",
+      "key": "little",
+      "name": "小奶蛙",
+      "label": "小蛙",
+      "bio": "张大嘴巴挥手踢腿的开心小幼蛙，活力满格的星形舞王。",
+      "highPoly": {
+        "filename": "03-little-highpoly.glb",
+        "bytes": 60696544,
+        "sizeMB": 57.88,
+        "vertices": 1058038,
+        "triangles": 1999562,
+        "textures": [
+          "BaseColor 4096x4096",
+          "MetallicRoughness 4096x4096",
+          "Normal 4096x4096"
+        ],
+        "textureResolutions": [
+          "4096x4096",
+          "4096x4096",
+          "4096x4096"
+        ],
+        "dimensions": [
+          0.9995,
+          1.1367,
+          0.5878
+        ],
+        "downloadUrl": "https://github.com/sheepbooy/naiwa-models/releases/download/v1.0.0/03-little-highpoly.glb"
+      },
+      "preview": {
+        "filename": "03-小奶蛙.glb",
+        "path": "models/preview/03-小奶蛙.glb",
+        "bytes": 935592,
+        "sizeKB": 913.7,
+        "vertices": 20188,
+        "triangles": 32000,
+        "textures": [
+          "BaseColor 1024x1024",
+          "MetallicRoughness 512x512"
+        ],
+        "textureResolutions": [
+          "1024x1024",
+          "512x512"
+        ],
+        "dimensions": [
+          1.8903,
+          2.15,
+          1.1116
+        ]
+      }
+    },
+    {
+      "id": "04",
+      "key": "egg",
+      "name": "奶蛋",
+      "label": "奶蛋",
+      "bio": "圆润到无可挑剔的奶油鹅蛋，撅着一只呆萌小扁嘴。",
+      "highPoly": {
+        "filename": "04-egg-highpoly.glb",
+        "bytes": 61736744,
+        "sizeMB": 58.88,
+        "vertices": 1088599,
+        "triangles": 1995320,
+        "textures": [
+          "BaseColor 4096x4096",
+          "MetallicRoughness 4096x4096",
+          "Normal 4096x4096"
+        ],
+        "textureResolutions": [
+          "4096x4096",
+          "4096x4096",
+          "4096x4096"
+        ],
+        "dimensions": [
+          0.9431,
+          1.1328,
+          0.9088
+        ],
+        "downloadUrl": "https://github.com/sheepbooy/naiwa-models/releases/download/v1.0.0/04-egg-highpoly.glb"
+      },
+      "preview": {
+        "filename": "04-奶蛋.glb",
+        "path": "models/preview/04-奶蛋.glb",
+        "bytes": 943384,
+        "sizeKB": 921.3,
+        "vertices": 20705,
+        "triangles": 32000,
+        "textures": [
+          "BaseColor 1024x1024",
+          "MetallicRoughness 512x512"
+        ],
+        "textureResolutions": [
+          "1024x1024",
+          "512x512"
+        ],
+        "dimensions": [
+          1.79,
+          2.15,
+          1.7251
+        ]
+      }
+    },
+    {
+      "id": "05",
+      "key": "mouse",
+      "name": "奶鼠",
+      "label": "奶鼠",
+      "bio": "顶着两只大圆盘招风耳，招手打招呼时尾巴还会悄悄翘起。",
+      "highPoly": {
+        "filename": "05-mouse-highpoly.glb",
+        "bytes": 60055636,
+        "sizeMB": 57.27,
+        "vertices": 1048049,
+        "triangles": 1999378,
+        "textures": [
+          "BaseColor 4096x4096",
+          "MetallicRoughness 4096x4096",
+          "Normal 4096x4096"
+        ],
+        "textureResolutions": [
+          "4096x4096",
+          "4096x4096",
+          "4096x4096"
+        ],
+        "dimensions": [
+          0.7633,
+          1.0755,
+          0.6913
+        ],
+        "downloadUrl": "https://github.com/sheepbooy/naiwa-models/releases/download/v1.0.0/05-mouse-highpoly.glb"
+      },
+      "preview": {
+        "filename": "05-奶鼠.glb",
+        "path": "models/preview/05-奶鼠.glb",
+        "bytes": 915916,
+        "sizeKB": 894.4,
+        "vertices": 20225,
+        "triangles": 32000,
+        "textures": [
+          "BaseColor 1024x1024",
+          "MetallicRoughness 512x512"
+        ],
+        "textureResolutions": [
+          "1024x1024",
+          "512x512"
+        ],
+        "dimensions": [
+          1.5251,
+          2.15,
+          1.3815
+        ]
+      }
+    },
+    {
+      "id": "06",
+      "key": "bean",
+      "name": "奶豆",
+      "label": "奶豆",
+      "bio": "一颗顶着青柠高光的圆滚滚奶豆，情绪最稳、微笑最治愈。",
+      "highPoly": {
+        "filename": "06-bean-highpoly.glb",
+        "bytes": 61106268,
+        "sizeMB": 58.28,
+        "vertices": 1064320,
+        "triangles": 1993420,
+        "textures": [
+          "BaseColor 4096x4096",
+          "MetallicRoughness 4096x4096",
+          "Normal 4096x4096"
+        ],
+        "textureResolutions": [
+          "4096x4096",
+          "4096x4096",
+          "4096x4096"
+        ],
+        "dimensions": [
+          1.0151,
+          1.0694,
+          0.9621
+        ],
+        "downloadUrl": "https://github.com/sheepbooy/naiwa-models/releases/download/v1.0.0/06-bean-highpoly.glb"
+      },
+      "preview": {
+        "filename": "06-奶豆.glb",
+        "path": "models/preview/06-奶豆.glb",
+        "bytes": 982704,
+        "sizeKB": 959.7,
+        "vertices": 20515,
+        "triangles": 32000,
+        "textures": [
+          "BaseColor 1024x1024",
+          "MetallicRoughness 512x512"
+        ],
+        "textureResolutions": [
+          "1024x1024",
+          "512x512"
+        ],
+        "dimensions": [
+          2.0408,
+          2.15,
+          1.9343
+        ]
+      }
+    },
+    {
+      "id": "07",
+      "key": "dog",
+      "name": "奶狗",
+      "label": "奶狗",
+      "bio": "四条小短腿站得稳稳当当，垂着一对深棕大耳朵咧嘴大笑。",
+      "highPoly": {
+        "filename": "07-dog-highpoly.glb",
+        "bytes": 61752392,
+        "sizeMB": 58.89,
+        "vertices": 1077639,
+        "triangles": 1999978,
+        "textures": [
+          "BaseColor 4096x4096",
+          "MetallicRoughness 4096x4096",
+          "Normal 4096x4096"
+        ],
+        "textureResolutions": [
+          "4096x4096",
+          "4096x4096",
+          "4096x4096"
+        ],
+        "dimensions": [
+          0.6013,
+          0.9437,
+          0.9284
+        ],
+        "downloadUrl": "https://github.com/sheepbooy/naiwa-models/releases/download/v1.0.0/07-dog-highpoly.glb"
+      },
+      "preview": {
+        "filename": "07-奶狗.glb",
+        "path": "models/preview/07-奶狗.glb",
+        "bytes": 1029064,
+        "sizeKB": 1004.9,
+        "vertices": 20494,
+        "triangles": 32000,
+        "textures": [
+          "BaseColor 1024x1024",
+          "MetallicRoughness 512x512"
+        ],
+        "textureResolutions": [
+          "1024x1024",
+          "512x512"
+        ],
+        "dimensions": [
+          1.3696,
+          2.15,
+          2.115
+        ]
+      }
+    },
+    {
+      "id": "08",
+      "key": "pink",
+      "name": "奶粉",
+      "label": "奶粉",
+      "bio": "樱花粉配色的经典侧站小奶蛙，傲娇微仰下巴萌度翻倍。",
+      "highPoly": {
+        "filename": "08-pink-highpoly.glb",
+        "bytes": 60838908,
+        "sizeMB": 58.02,
+        "vertices": 1062970,
+        "triangles": 1998078,
+        "textures": [
+          "BaseColor 4096x4096",
+          "MetallicRoughness 4096x4096",
+          "Normal 4096x4096"
+        ],
+        "textureResolutions": [
+          "4096x4096",
+          "4096x4096",
+          "4096x4096"
+        ],
+        "dimensions": [
+          0.5344,
+          1.1217,
+          0.5781
+        ],
+        "downloadUrl": "https://github.com/sheepbooy/naiwa-models/releases/download/v1.0.0/08-pink-highpoly.glb"
+      },
+      "preview": {
+        "filename": "08-奶粉.glb",
+        "path": "models/preview/08-奶粉.glb",
+        "bytes": 979252,
+        "sizeKB": 956.3,
+        "vertices": 20769,
+        "triangles": 32000,
+        "textures": [
+          "BaseColor 1024x1024",
+          "MetallicRoughness 512x512"
+        ],
+        "textureResolutions": [
+          "1024x1024",
+          "512x512"
+        ],
+        "dimensions": [
+          1.0243,
+          2.15,
+          1.108
+        ]
+      }
+    },
+    {
+      "id": "09",
+      "key": "chicken",
+      "name": "奶鸡",
+      "label": "奶鸡",
+      "bio": "顶着鲜红三瓣大鸡冠、翘起饱满扇形尾羽的胖乎乎小奶鸡。",
+      "highPoly": {
+        "filename": "09-chicken-highpoly.glb",
+        "bytes": 61206236,
+        "sizeMB": 58.37,
+        "vertices": 1073368,
+        "triangles": 1999446,
+        "textures": [
+          "BaseColor 4096x4096",
+          "MetallicRoughness 4096x4096",
+          "Normal 4096x4096"
+        ],
+        "textureResolutions": [
+          "4096x4096",
+          "4096x4096",
+          "4096x4096"
+        ],
+        "dimensions": [
+          0.7227,
+          1.0486,
+          0.8748
+        ],
+        "downloadUrl": "https://github.com/sheepbooy/naiwa-models/releases/download/v1.0.0/09-chicken-highpoly.glb"
+      },
+      "preview": {
+        "filename": "09-奶鸡.glb",
+        "path": "models/preview/09-奶鸡.glb",
+        "bytes": 968084,
+        "sizeKB": 945.4,
+        "vertices": 20493,
+        "triangles": 32000,
+        "textures": [
+          "BaseColor 1024x1024",
+          "MetallicRoughness 512x512"
+        ],
+        "textureResolutions": [
+          "1024x1024",
+          "512x512"
+        ],
+        "dimensions": [
+          1.4815,
+          2.15,
+          1.7938
+        ]
+      }
+    },
+    {
+      "id": "10",
+      "key": "cat",
+      "name": "奶猫",
+      "label": "奶猫",
+      "bio": "一坨融化在地上的液体小奶猫，软绵绵的背影让人想捏一把。",
+      "highPoly": {
+        "filename": "10-cat-highpoly.glb",
+        "bytes": 61132468,
+        "sizeMB": 58.3,
+        "vertices": 1066609,
+        "triangles": 1998450,
+        "textures": [
+          "BaseColor 4096x4096",
+          "MetallicRoughness 4096x4096",
+          "Normal 4096x4096"
+        ],
+        "textureResolutions": [
+          "4096x4096",
+          "4096x4096",
+          "4096x4096"
+        ],
+        "dimensions": [
+          0.8362,
+          0.845,
+          0.7846
+        ],
+        "downloadUrl": "https://github.com/sheepbooy/naiwa-models/releases/download/v1.0.0/10-cat-highpoly.glb"
+      },
+      "preview": {
+        "filename": "10-奶猫.glb",
+        "path": "models/preview/10-奶猫.glb",
+        "bytes": 926480,
+        "sizeKB": 904.8,
+        "vertices": 20196,
+        "triangles": 32000,
+        "textures": [
+          "BaseColor 1024x1024",
+          "MetallicRoughness 512x512"
+        ],
+        "textureResolutions": [
+          "1024x1024",
+          "512x512"
+        ],
+        "dimensions": [
+          2.1281,
+          2.15,
+          1.9966
+        ]
+      }
+    },
+    {
+      "id": "11",
+      "key": "poop",
+      "name": "奶屎",
+      "label": "奶屎",
+      "bio": "四层完美螺旋裱花造型的软萌奶屎，自带淡定微笑气质。",
+      "highPoly": {
+        "filename": "11-poop-highpoly.glb",
+        "bytes": 61587116,
+        "sizeMB": 58.73,
+        "vertices": 1061096,
+        "triangles": 1999870,
+        "textures": [
+          "BaseColor 4096x4096",
+          "MetallicRoughness 4096x4096",
+          "Normal 4096x4096"
+        ],
+        "textureResolutions": [
+          "4096x4096",
+          "4096x4096",
+          "4096x4096"
+        ],
+        "dimensions": [
+          0.864,
+          0.95,
+          0.7891
+        ],
+        "downloadUrl": "https://github.com/sheepbooy/naiwa-models/releases/download/v1.0.0/11-poop-highpoly.glb"
+      },
+      "preview": {
+        "filename": "11-奶屎.glb",
+        "path": "models/preview/11-奶屎.glb",
+        "bytes": 938704,
+        "sizeKB": 916.7,
+        "vertices": 19844,
+        "triangles": 32000,
+        "textures": [
+          "BaseColor 1024x1024",
+          "MetallicRoughness 512x512"
+        ],
+        "textureResolutions": [
+          "1024x1024",
+          "512x512"
+        ],
+        "dimensions": [
+          1.9556,
+          2.15,
+          1.7861
+        ]
+      }
+    },
+    {
+      "id": "12",
+      "key": "soy",
+      "name": "豆奶",
+      "label": "豆奶",
+      "bio": "留着利落偏分黑色波波头的乖巧豆奶娃娃，前后左右都很精致。",
+      "highPoly": {
+        "filename": "12-soy-highpoly.glb",
+        "bytes": 61588936,
+        "sizeMB": 58.74,
+        "vertices": 1067124,
+        "triangles": 2000000,
+        "textures": [
+          "BaseColor 4096x4096",
+          "MetallicRoughness 4096x4096",
+          "Normal 4096x4096"
+        ],
+        "textureResolutions": [
+          "4096x4096",
+          "4096x4096",
+          "4096x4096"
+        ],
+        "dimensions": [
+          0.5357,
+          1.1635,
+          0.5037
+        ],
+        "downloadUrl": "https://github.com/sheepbooy/naiwa-models/releases/download/v1.0.0/12-soy-highpoly.glb"
+      },
+      "preview": {
+        "filename": "12-豆奶.glb",
+        "path": "models/preview/12-豆奶.glb",
+        "bytes": 1090536,
+        "sizeKB": 1065.0,
+        "vertices": 20273,
+        "triangles": 32000,
+        "textures": [
+          "BaseColor 1024x1024",
+          "MetallicRoughness 512x512"
+        ],
+        "textureResolutions": [
+          "1024x1024",
+          "512x512"
+        ],
+        "dimensions": [
+          0.9897,
+          2.15,
+          0.9306
+        ]
+      }
+    },
+    {
+      "id": "13",
+      "key": "rabbit",
+      "name": "奶兔",
+      "label": "奶兔",
+      "bio": "竖起两只修长软萌大兔耳的直立小胖兔，屁股后面藏着毛球小尾巴。",
+      "highPoly": {
+        "filename": "13-rabbit-highpoly.glb",
+        "bytes": 60702580,
+        "sizeMB": 57.89,
+        "vertices": 1068759,
+        "triangles": 1998744,
+        "textures": [
+          "BaseColor 4096x4096",
+          "MetallicRoughness 4096x4096",
+          "Normal 4096x4096"
+        ],
+        "textureResolutions": [
+          "4096x4096",
+          "4096x4096",
+          "4096x4096"
+        ],
+        "dimensions": [
+          0.541,
+          1.1255,
+          0.546
+        ],
+        "downloadUrl": "https://github.com/sheepbooy/naiwa-models/releases/download/v1.0.0/13-rabbit-highpoly.glb"
+      },
+      "preview": {
+        "filename": "13-奶兔.glb",
+        "path": "models/preview/13-奶兔.glb",
+        "bytes": 895612,
+        "sizeKB": 874.6,
+        "vertices": 20164,
+        "triangles": 32000,
+        "textures": [
+          "BaseColor 1024x1024",
+          "MetallicRoughness 512x512"
+        ],
+        "textureResolutions": [
+          "1024x1024",
+          "512x512"
+        ],
+        "dimensions": [
+          1.0333,
+          2.15,
+          1.0426
+        ]
+      }
+    },
+    {
+      "id": "14",
+      "key": "fish",
+      "name": "奶鱼",
+      "label": "奶鱼",
+      "bio": "像小海豚一样腾空跃起的丝滑奶鱼，张开两只迷你小鳍臂。",
+      "highPoly": {
+        "filename": "14-fish-highpoly.glb",
+        "bytes": 61698556,
+        "sizeMB": 58.84,
+        "vertices": 1052139,
+        "triangles": 1999900,
+        "textures": [
+          "BaseColor 4096x4096",
+          "MetallicRoughness 4096x4096",
+          "Normal 4096x4096"
+        ],
+        "textureResolutions": [
+          "4096x4096",
+          "4096x4096",
+          "4096x4096"
+        ],
+        "dimensions": [
+          0.6598,
+          1.0866,
+          0.5006
+        ],
+        "downloadUrl": "https://github.com/sheepbooy/naiwa-models/releases/download/v1.0.0/14-fish-highpoly.glb"
+      },
+      "preview": {
+        "filename": "14-奶鱼.glb",
+        "path": "models/preview/14-奶鱼.glb",
+        "bytes": 952236,
+        "sizeKB": 929.9,
+        "vertices": 20086,
+        "triangles": 32000,
+        "textures": [
+          "BaseColor 1024x1024",
+          "MetallicRoughness 512x512"
+        ],
+        "textureResolutions": [
+          "1024x1024",
+          "512x512"
+        ],
+        "dimensions": [
+          1.3056,
+          2.15,
+          0.9905
+        ]
+      }
+    },
+    {
+      "id": "15",
+      "key": "tea",
+      "name": "奶茶",
+      "label": "奶茶",
+      "bio": "陶瓷杯里盛满浓香奶茶，戴着暖棕小手套开心咧嘴大笑。",
+      "highPoly": {
+        "filename": "15-tea-highpoly.glb",
+        "bytes": 64373808,
+        "sizeMB": 61.39,
+        "vertices": 1104547,
+        "triangles": 1996446,
+        "textures": [
+          "BaseColor 4096x4096",
+          "MetallicRoughness 4096x4096",
+          "Normal 4096x4096"
+        ],
+        "textureResolutions": [
+          "4096x4096",
+          "4096x4096",
+          "4096x4096"
+        ],
+        "dimensions": [
+          0.9516,
+          0.9523,
+          0.7118
+        ],
+        "downloadUrl": "https://github.com/sheepbooy/naiwa-models/releases/download/v1.0.0/15-tea-highpoly.glb"
+      },
+      "preview": {
+        "filename": "15-奶茶.glb",
+        "path": "models/preview/15-奶茶.glb",
+        "bytes": 1079600,
+        "sizeKB": 1054.3,
+        "vertices": 20618,
+        "triangles": 32000,
+        "textures": [
+          "BaseColor 1024x1024",
+          "MetallicRoughness 512x512"
+        ],
+        "textureResolutions": [
+          "1024x1024",
+          "512x512"
+        ],
+        "dimensions": [
+          2.1483,
+          2.15,
+          1.6067
+        ]
+      }
+    },
+    {
+      "id": "16",
+      "key": "bottle",
+      "name": "奶瓶",
+      "label": "奶瓶",
+      "bio": "通体如瓷器般丝滑的水滴奶瓶蛙，圆鼓鼓的乳白肚皮手感一流。",
+      "highPoly": {
+        "filename": "16-bottle-highpoly.glb",
+        "bytes": 59932732,
+        "sizeMB": 57.16,
+        "vertices": 1042669,
+        "triangles": 1999456,
+        "textures": [
+          "BaseColor 4096x4096",
+          "MetallicRoughness 4096x4096",
+          "Normal 4096x4096"
+        ],
+        "textureResolutions": [
+          "4096x4096",
+          "4096x4096",
+          "4096x4096"
+        ],
+        "dimensions": [
+          0.7717,
+          1.156,
+          0.76
+        ],
+        "downloadUrl": "https://github.com/sheepbooy/naiwa-models/releases/download/v1.0.0/16-bottle-highpoly.glb"
+      },
+      "preview": {
+        "filename": "16-奶瓶.glb",
+        "path": "models/preview/16-奶瓶.glb",
+        "bytes": 938540,
+        "sizeKB": 916.5,
+        "vertices": 19980,
+        "triangles": 32000,
+        "textures": [
+          "BaseColor 1024x1024",
+          "MetallicRoughness 512x512"
+        ],
+        "textureResolutions": [
+          "1024x1024",
+          "512x512"
+        ],
+        "dimensions": [
+          1.4353,
+          2.15,
+          1.4137
+        ]
+      }
+    },
+    {
+      "id": "17",
+      "key": "sigma",
+      "name": "西格玛奶蛙",
+      "label": "肌蛙",
+      "bio": "方下巴、厚胸肌、双臂紧抱的西格玛硬汉奶蛙，气场拉满。",
+      "highPoly": {
+        "filename": "17-sigma-highpoly.glb",
+        "bytes": 60849368,
+        "sizeMB": 58.03,
+        "vertices": 1067558,
+        "triangles": 1998720,
+        "textures": [
+          "BaseColor 4096x4096",
+          "MetallicRoughness 4096x4096",
+          "Normal 4096x4096"
+        ],
+        "textureResolutions": [
+          "4096x4096",
+          "4096x4096",
+          "4096x4096"
+        ],
+        "dimensions": [
+          0.9264,
+          0.8523,
+          0.6826
+        ],
+        "downloadUrl": "https://github.com/sheepbooy/naiwa-models/releases/download/v1.0.0/17-sigma-highpoly.glb"
+      },
+      "preview": {
+        "filename": "17-西格玛奶蛙.glb",
+        "path": "models/preview/17-西格玛奶蛙.glb",
+        "bytes": 922260,
+        "sizeKB": 900.6,
+        "vertices": 20393,
+        "triangles": 32000,
+        "textures": [
+          "BaseColor 1024x1024",
+          "MetallicRoughness 512x512"
+        ],
+        "textureResolutions": [
+          "1024x1024",
+          "512x512"
+        ],
+        "dimensions": [
+          2.3367,
+          2.15,
+          1.7217
+        ]
+      }
+    },
+    {
+      "id": "18",
+      "key": "kangaroo",
+      "name": "肥嘟嘟袋鼠",
+      "label": "袋鼠",
+      "bio": "顶着红彤彤大鼻子席地而坐的芒果黄袋鼠，后背拖着圆实粗尾巴。",
+      "highPoly": {
+        "filename": "18-kangaroo-highpoly.glb",
+        "bytes": 61554656,
+        "sizeMB": 58.7,
+        "vertices": 1078502,
+        "triangles": 1999726,
+        "textures": [
+          "BaseColor 4096x4096",
+          "MetallicRoughness 4096x4096",
+          "Normal 4096x4096"
+        ],
+        "textureResolutions": [
+          "4096x4096",
+          "4096x4096",
+          "4096x4096"
+        ],
+        "dimensions": [
+          0.6003,
+          0.9549,
+          0.7107
+        ],
+        "downloadUrl": "https://github.com/sheepbooy/naiwa-models/releases/download/v1.0.0/18-kangaroo-highpoly.glb"
+      },
+      "preview": {
+        "filename": "18-肥嘟嘟袋鼠.glb",
+        "path": "models/preview/18-肥嘟嘟袋鼠.glb",
+        "bytes": 976908,
+        "sizeKB": 954.0,
+        "vertices": 20290,
+        "triangles": 32000,
+        "textures": [
+          "BaseColor 1024x1024",
+          "MetallicRoughness 512x512"
+        ],
+        "textureResolutions": [
+          "1024x1024",
+          "512x512"
+        ],
+        "dimensions": [
+          1.3512,
+          2.15,
+          1.6003
+        ]
+      }
+    },
+    {
+      "id": "19",
+      "key": "cow",
+      "name": "牛来",
+      "label": "牛来",
+      "bio": "眉头紧锁却难掩憨气的「牛来」橙牛胸像，胸前印着灵魂白字「妈妈」。",
+      "highPoly": {
+        "filename": "19-cow-highpoly.glb",
+        "bytes": 18147016,
+        "sizeMB": 17.31,
+        "vertices": 278243,
+        "triangles": 500000,
+        "textures": [
+          "BaseColor 4096x4096",
+          "MetallicRoughness 4096x4096",
+          "Normal 4096x4096"
+        ],
+        "textureResolutions": [
+          "4096x4096",
+          "4096x4096",
+          "4096x4096"
+        ],
+        "dimensions": [
+          0.8342,
+          0.8502,
+          0.631
+        ],
+        "downloadUrl": "https://github.com/sheepbooy/naiwa-models/releases/download/v1.0.0/19-cow-highpoly.glb"
+      },
+      "preview": {
+        "filename": "19-牛来.glb",
+        "path": "models/preview/19-牛来.glb",
+        "bytes": 1086676,
+        "sizeKB": 1061.2,
+        "vertices": 21173,
+        "triangles": 32000,
+        "textures": [
+          "BaseColor 1024x1024",
+          "MetallicRoughness 512x512"
+        ],
+        "textureResolutions": [
+          "1024x1024",
+          "512x512"
+        ],
+        "dimensions": [
+          2.1093,
+          2.15,
+          1.5958
+        ]
+      }
+    },
+    {
+      "id": "20",
+      "key": "capy",
+      "name": "水豚噜噜",
+      "label": "水豚",
+      "bio": "头顶稳稳顶着一只鲜橙小橘子、身穿橙红小短裤的佛系水豚噜噜。",
+      "highPoly": {
+        "filename": "20-capy-highpoly.glb",
+        "bytes": 63410404,
+        "sizeMB": 60.47,
+        "vertices": 1118256,
+        "triangles": 1994680,
+        "textures": [
+          "BaseColor 4096x4096",
+          "MetallicRoughness 4096x4096",
+          "Normal 4096x4096"
+        ],
+        "textureResolutions": [
+          "4096x4096",
+          "4096x4096",
+          "4096x4096"
+        ],
+        "dimensions": [
+          0.6834,
+          1.1213,
+          0.6882
+        ],
+        "downloadUrl": "https://github.com/sheepbooy/naiwa-models/releases/download/v1.0.0/20-capy-highpoly.glb"
+      },
+      "preview": {
+        "filename": "20-水豚噜噜.glb",
+        "path": "models/preview/20-水豚噜噜.glb",
+        "bytes": 1041492,
+        "sizeKB": 1017.1,
+        "vertices": 20496,
+        "triangles": 32000,
+        "textures": [
+          "BaseColor 1024x1024",
+          "MetallicRoughness 512x512"
+        ],
+        "textureResolutions": [
+          "1024x1024",
+          "512x512"
+        ],
+        "dimensions": [
+          1.3104,
+          2.15,
+          1.3198
+        ]
+      }
+    }
+  ]
+}
